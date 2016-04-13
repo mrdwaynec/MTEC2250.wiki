@@ -15,7 +15,10 @@ Where:It can be in all sports of all level and especially Pro Level.
 When: When people are engaging in sports that are collision involved.
 why:Some people suffer from concussions, people of all ages can use a simple headband/wristband/accesory that can potentally save their lives by allowing the concussion to be recognized immediately and treated accordingly.
 How: A person will wear a headband/waistband/kneeband and it will encase an accelerometer and after research we will find how much G's it takes to bring on a concussion.
-
-
-
-
+**Track Shirt**
+A realistic project that can be a wearble shirt taht will track your jogging/running progress and show it on the wrist part of the long sleeve shirt.
+Who: Everyone, mainly frequent runners, marathon runners, people exercising.
+What: Be monitored/tracked on physical activity for progress on how many miles they ran, in how long and how many calories burned.
+Where:It can be mostly for outdoors and for gyms.
+When: When people are engaging in physical activity.
+why:Some people would like some clothes that allows them to sweat and also can be used to display accomplishments and accolades to them and other joggers that theuy may cross paths with.
