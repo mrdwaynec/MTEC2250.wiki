@@ -13,3 +13,6 @@ https://www.sparkfun.com/products/12650 This is the pulse monito I will use to s
 https://www.arduino.cc/en/Main/ArduinoBoardMega2560 Arduino Mega I will buy to hook all my snsors up to.
 
 https://www.adafruit.com/products/1413 Accelerometer i would use for the head/neck.
+
+Gyroscope and Accelerometer differences/information:
+http://www.livescience.com/40103-accelerometer-vs-gyroscope.html
