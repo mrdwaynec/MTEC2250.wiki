@@ -2,6 +2,7 @@ Working with Accelerometers
 			April, 23,2016
 
 			Dwayne Carolina
+![](https://github.com/mrdwaynec/MTEC2250/blob/master/Accelerometer.png)
 
  
 
