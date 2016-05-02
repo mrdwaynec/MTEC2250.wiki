@@ -13,7 +13,8 @@ Working with Accelerometers
  
 An accelerometer is an electromechanical device that will measure acceleration forces. These forces may be static, like the constant force of gravity pulling at your feet, or they could be dynamic - caused by moving or vibrating the accelerometer. The way I am planning to use the function of the accelerometer in my project is to encase it in a 3D printed box and wire it up to my Arduino Nano inside. Then I’m going to use the acceleration feedback that I receive from the accelerometer to determine if the force that the person was hit by was hard/strong enough to cause a concussion. From deep research I found that 90-100 g force causes concussions, so the accelerometer will be able to read up to around 250 and so we can monitor when the G-force is up to or passed 90-100.
 
- 
+
+![](https://github.com/mrdwaynec/MTEC2250/blob/master/howitworks.png) 
 
 
 http://www.pjrc.com/teensy/td_libs_Encoder.html. I used the basic code in the library example.
