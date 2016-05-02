@@ -3,6 +3,7 @@ Working with Accelerometers
 
 			Dwayne Carolina
 ![](https://github.com/mrdwaynec/MTEC2250/blob/master/Accelerometer.png)
+![](https://github.com/mrdwaynec/MTEC2250/blob/master/sensors_wiring.jpg)
 
  
 
