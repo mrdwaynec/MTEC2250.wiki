@@ -20,3 +20,6 @@ http://www.livescience.com/40103-accelerometer-vs-gyroscope.html
 
 SetUp Advice in comments:
 http://www.robotshop.com/blog/en/arduino-5-minute-tutorials-lesson-7-accelerometers-gyros-imus-3634
+
+**Step By Step How to!!!!!!!**
+http://www.instructables.com/id/Interfacing-ADXL335-with-ARDUINO/
