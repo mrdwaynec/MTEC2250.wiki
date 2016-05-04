@@ -16,3 +16,7 @@ https://www.adafruit.com/products/1413 Accelerometer i would use for the head/ne
 
 Gyroscope and Accelerometer differences/information:
 http://www.livescience.com/40103-accelerometer-vs-gyroscope.html
+
+
+SetUp Advice in comments:
+http://www.robotshop.com/blog/en/arduino-5-minute-tutorials-lesson-7-accelerometers-gyros-imus-3634
